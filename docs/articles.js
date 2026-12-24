@@ -129,5 +129,60 @@ window.ARTICLES = [
     ],
     "provenance": "Programme et affiche du Red Social Club du vendredi 20 novembre 2026.",
     "references": []
+  },
+  {
+    "id": "argent-existe-qui-decide",
+    "date": "23 novembre 2026",
+    "place": "France",
+    "category": "Le débat",
+    "type": "Ce que propose le PCF",
+    "title": "L’argent existe. Qui en décide ?",
+    "deck": "« CommunisteS », la lettre du PCF, revient le 18 novembre sur un mois de mobilisation. Son idée : reprendre la main sur l’argent.",
+    "tags": ["Économie", "Services publics", "Salaires"],
+    "paragraphs": [
+      "## Les salaires",
+      "Samedi 14 novembre, on manifestait « pour la cinquième fois en un mois » contre la vie chère : 200 000 personnes, selon les organisations de jeunesse. La lettre demande de « porter le Smic à 2 200 euros brut par mois et augmenter tous les salaires ». Elle rappelle les 72 milliards d’euros de dividendes versés par le CAC 40 au titre de 2025.",
+      "## L’argent public",
+      "Le Sénat a évalué à 211 milliards d’euros les aides publiques aux entreprises en 2023, « dans sa définition la plus large ». Le PCF veut que salariés et élus puissent en vérifier l’usage. Il propose aussi que la Caisse des dépôts avance 100 milliards d’euros aux services publics, pour former et recruter.",
+      "« Quand il s’agit des actionnaires, l’argent se trouve. » CommunisteS, n° 1109, 18 novembre 2026.",
+      "## Pour aller plus loin",
+      "La lettre « Les revues du PCF » du 20 novembre signale Économie & Politique n° 866-867 : « Quels moyens financiers pour satisfaire les exigences du pays ? »",
+      "## Notre regard · Des comptes à rendre",
+      "On demande aux salariés ce que coûterait une hausse ; on demande rarement aux entreprises ce qu’elles ont fait de l’argent reçu."
+    ],
+    "provenance": "La Voix des Luttes n° 4, 23 novembre 2026. Lettres « CommunisteS » et « Les revues du PCF ».",
+    "references": [
+      {"label": "« 17 novembre, un mois de mobilisation et toujours les mêmes urgences », CommunisteS n° 1109", "url": "https://www.pcf.fr/1711_un_mois_de_mobilisation_et_toujours_memes_urgences"},
+      {"label": "Les revues du PCF", "url": "https://linktr.ee/REVUES_DU_PCF"},
+      {"label": "Sommaire d’Économie & Politique n° 866-867", "url": "https://www.economie-et-politique.org/2026/11/02/numero-866-857-septembre-octobre-2026/"}
+    ]
+  },
+  {
+    "id": "trop-peu-emplois-qualifies",
+    "date": "23 novembre 2026",
+    "place": "France et Niort",
+    "category": "Jeunesse",
+    "type": "Formation",
+    "title": "Trop de diplômés ? Trop peu d’emplois qualifiés",
+    "deck": "Dans « CommunisteS » du 18 novembre, les Jeunes communistes répondent à ceux qui veulent « démassifier » l’enseignement supérieur.",
+    "tags": ["Niort", "Jeunesse", "Formation", "Économie"],
+    "paragraphs": [
+      "## Repères",
+      "27 % des diplômés occupaient en 2023 un emploi sous leur niveau. 16 % de recrutements de cadres débutants en moins en 2025.",
+      "## Ce que dit le MJCF",
+      "Le rapporteur de la loi qui a créé Parcoursup vante désormais la « démassification » de l’enseignement supérieur. Pour le Mouvement jeunes communistes, « le problème n’est pas l’excès de diplômés, mais le manque d’emplois qualifiés ».",
+      "Le texte refuse d’opposer le master au CAP : « une fausse querelle ». Il veut « former plus, et former mieux ».",
+      "Lors de la venue du sénateur Fabien Gay, la fédération a organisé un échange avec des élèves de lycée et de BTS sur le rôle d’un parlementaire et de la presse engagée.",
+      "## Le poids de l’industrie",
+      "Part de l’industrie manufacturière dans la valeur ajoutée, en %, selon le MJCF : Allemagne 19,8 ; France 10,8.",
+      "Pour le MJCF, l’appareil productif « s’érode » : c’est l’emploi qualifié qui manque, pas les diplômés.",
+      "## Notre regard · Le CAP et le master, ensemble",
+      "Vu d’un centre de formation d’apprentis comme d’un amphithéâtre, la querelle ne tient pas. Un pays qui produit et qui soigne a besoin d’ouvriers qualifiés, de techniciens, de soignants, d’enseignants. La question n’est pas de former moins : c’est de créer les emplois et de payer les qualifications."
+    ],
+    "provenance": "La Voix des Luttes n° 4, 23 novembre 2026. Lettre « CommunisteS ». Publication relayée par le PCF 79.",
+    "references": [
+      {"label": "« La démassification ou le choix de la fatalité », CommunisteS n° 1109", "url": "https://www.pcf.fr/la_demassification_ou_le_choix_de_la_fatalite"},
+      {"label": "Fabien Gay au Forum national de l’économie sociale et solidaire, publication relayée par le PCF 79", "url": "https://www.facebook.com/PCFDeuxSevres/posts/pfbid0kVRjg3dW24Nefuen8biHgZGtzsETuremFg8mnL8Nk8PK8TtUJLzjrLgeeawv95tfl"}
+    ]
   }
 ];
